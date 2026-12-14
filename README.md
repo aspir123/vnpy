@@ -7,7 +7,7 @@
 💬 Want to read this in **english** ? Go [**here**](README_ENG.md)
 
 <p align="center">
-    <img src ="https://img.shields.io/badge/version-4.4.0-blueviolet.svg"/>
+    <img src ="https://img.shields.io/badge/version-4.5.0-blueviolet.svg"/>
     <img src ="https://img.shields.io/badge/platform-windows|linux|macos-yellow.svg"/>
     <img src ="https://img.shields.io/badge/python-3.10|3.11|3.12|3.13-blue.svg" />
     <img src ="https://img.shields.io/github/actions/workflow/status/vnpy/vnpy/pythonapp.yml?branch=master"/>
@@ -106,10 +106,6 @@ vnpy.alpha模块的设计理念受到[Qlib](https://github.com/microsoft/qlib)�
 
         * :arrow_up: 华鑫奇点（[tora](https://www.github.com/vnpy/vnpy_tora)）：国内证券（A股）、ETF期权
 
-        * 东证OST（[ost](https://www.github.com/vnpy/vnpy_ost)）：国内证券（A股）
-
-        * 东方财富EMT（[emt](https://www.github.com/vnpy/vnpy_emt)）：国内证券（A股）
-
         * 飞鼠（[sgit](https://www.github.com/vnpy/vnpy_sgit)）：黄金TD、国内期货
 
         * :arrow_up: 金仕达黄金（[ksgold](https://www.github.com/vnpy/vnpy_ksgold)）：黄金TD
@@ -119,8 +115,6 @@ vnpy.alpha模块的设计理念受到[Qlib](https://github.com/microsoft/qlib)�
         * :arrow_up: 融航（[rohon](https://www.github.com/vnpy/vnpy_rohon)）：期货资管
 
         * :arrow_up: 杰宜斯（[jees](https://www.github.com/vnpy/vnpy_jees)）：期货资管
-
-        * 中汇亿达（[comstar](https://www.github.com/vnpy/vnpy_comstar)）：银行间市场
 
         * :arrow_up: TTS（[tts](https://www.github.com/vnpy/vnpy_tts)）：国内期货（仿真）
 
@@ -240,7 +234,19 @@ vnpy.alpha模块的设计理念受到[Qlib](https://github.com/microsoft/qlib)�
 
 ## 安装步骤
 
-在[这里](https://github.com/vnpy/vnpy/releases)下载Release发布版本，解压后运行以下命令安装：
+服务器和无界面策略使用基础包，Gateway、App 和数据库按需安装。示例见 [无界面 CTA](examples/no_ui/run.py) 和 [行情录制](examples/data_recorder/data_recorder.py)。
+
+```bash
+python -m pip install vnpy
+```
+
+使用 VeighNa Trader 或图表时，显式安装桌面依赖。已有 pip 桌面环境升级时使用同一命令。
+
+```bash
+python -m pip install -U "vnpy[gui]"
+```
+
+也可以在 [Release 页面](https://github.com/vnpy/vnpy/releases) 下载并解压源码。以下安装脚本会自动选择桌面依赖。
 
 **Windows**
 
